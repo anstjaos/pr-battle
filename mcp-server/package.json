@@ -1,0 +1,22 @@
+{
+  "name": "pr-battle-mcp",
+  "version": "1.0.0",
+  "description": "PR 한다이 깨자 - MCP server for judging GitHub PRs",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "pr-battle-mcp": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "dotenv": "^16.4.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

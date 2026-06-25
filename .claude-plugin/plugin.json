@@ -1,0 +1,28 @@
+{
+  "name": "pr-battle",
+  "version": "1.0.0",
+  "description": "PR 한다이 깨자 — 두 GitHub PR을 비교해 승자를 가립니다",
+  "author": "",
+  "license": "MIT",
+  "skills": [
+    {
+      "name": "battle",
+      "description": "두 PR을 비교 심사해 승자를 결정합니다",
+      "file": "skills/battle.md"
+    },
+    {
+      "name": "pr-review",
+      "description": "단일 PR을 세 심사위원이 평가합니다",
+      "file": "skills/review.md"
+    },
+    {
+      "name": "result",
+      "description": "마지막 battle 결과를 다시 보여줍니다",
+      "file": "skills/result.md"
+    }
+  ],
+  "mcp": {
+    "server": "./mcp-server/index.js",
+    "setup": "cd mcp-server && npm install"
+  }
+}
